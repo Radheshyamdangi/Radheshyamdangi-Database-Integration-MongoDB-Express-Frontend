@@ -1,0 +1,8 @@
+# Node modules ignore
+node_modules/
+
+# Env file ignore
+.env
+.env.local
+.env.production
+.env.development

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MongoDB User CRUD</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>User Management (MongoDB)</h1>
+
+    <form id="userForm">
+      <input id="name" type="text" placeholder="Enter name" required/>
+      <input id="email" type="email" placeholder="Enter email" required/>
+      <input id="age" type="number" placeholder="Enter age" required/>
+      <button type="submit" id="submitBtn">Add User</button>
+    </form>
+
+    <ul id="userList"></ul>
+  </div>
+
+<script src="index.js"></script>
+</body>
+</html>
